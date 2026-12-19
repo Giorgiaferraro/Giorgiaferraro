@@ -1,6 +1,6 @@
 # Hi, I'm Giorgia 👋
 
-<!-- TODO: one line about you, e.g. "Aerospace engineering student at <university>" -->
+🎓 Computer Engineering student at **Politecnico di Torino**
 
 <a href="https://github.com/ASTRA-IT-Team"><img src="https://avatars.githubusercontent.com/u/213955962?v=4" alt="ASTRA Team" width="56" align="left"></a>
 
