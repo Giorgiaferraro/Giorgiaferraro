@@ -78,4 +78,6 @@ Arduino test benches for motor control and actuation: shell opening and movement
 
 C / C++ · STM32 · Arduino · Python · ROS 2 · JavaScript / React · Node.js · Docker · Git · GitHub Issues & code review
 
-<!-- TODO: contact links, e.g. LinkedIn or email -->
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Giorgia%20Ferraro-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgia-ferraro-781456253)
